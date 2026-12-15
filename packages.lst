@@ -80,6 +80,7 @@ bookworm        qbittorrent                 qbittorrent-nox                 5.1.
 bookworm        qbittorrent                 qbittorrent-nox                 5.1.4                  qbittorrent-nox.5.1.4_lt2.0.12.amd64                     e6f292a429b21731335ea97dee679c11    
 bookworm        qbittorrent                 qbittorrent-nox                 5.2.3                  qbittorrent-nox.5.2.3_lt2.0.14.amd64                     4e067754fc60c8d0109fcea3403fb405    
 bookworm        qbittorrent                 qbittorrent-nox                 5.3.1                  qbittorrent-nox.5.3.1_lt2.0.16.amd64                     a475f444baced88b5b2140d8693e4660    
+bookworm        qbittorrent                 qbittorrent-nox-hdd             5.3.1                  qbittorrent-nox-hdd.5.3.1_lt1.2.20.amd64                 b65a95188602a5f8d2665d069d292793    
 
 bookworm        qt6                         libqt6essentials-dev            6.8.0                  libqt6essentials-dev_6.8.0-2build1_amd64.deb             0417b18dc0467ce53b8618cf2c2012ed    
 bookworm        qt6                         libqt6essentials-dev            6.11.1                 libqt6essentials-dev_6.11.1-2build1_amd64.deb            a688c32bb3173b904b950667620dc086    
@@ -301,6 +302,7 @@ jammy           qbittorrent                 qbittorrent-nox                 5.1.
 jammy           qbittorrent                 qbittorrent-nox                 5.1.4                  qbittorrent-nox.5.1.4_lt2.0.12.amd64                     0e1a8352263a2b4ae6d0434a99e835a8    
 jammy           qbittorrent                 qbittorrent-nox                 5.2.3                  qbittorrent-nox.5.2.3_lt2.0.14.amd64                     8a937601dd89c863c56aee62f498f6bf    
 jammy           qbittorrent                 qbittorrent-nox                 5.3.1                  qbittorrent-nox.5.3.1_lt2.0.16.amd64                     6743ba105fd1a46c4d9e349ba25e292e    
+jammy           qbittorrent                 qbittorrent-nox-hdd             5.3.1                  qbittorrent-nox-hdd.5.3.1_lt1.2.20.amd64                 29e75170223db3d5584c7e08018ad25b    
 
 jammy           qt6                         libqt6essentials-dev            6.8.0                  libqt6essentials-dev_6.8.0-2build1_amd64.deb             befcea029398af89c25201600afea31f    
 jammy           qt6                         libqt6essentials-dev            6.11.1                 libqt6essentials-dev_6.11.1-2build1_amd64.deb            8cbbc011b27d0794f755b9f9943cc330    
@@ -363,6 +365,7 @@ noble           python                      python313                       3.13
 
 noble           qbittorrent                 qbittorrent-nox                 5.2.3                  qbittorrent-nox.5.2.3_lt2.0.14.amd64                     9e09fab52f294152b977f71a1ceb315f    
 noble           qbittorrent                 qbittorrent-nox                 5.3.1                  qbittorrent-nox.5.3.1_lt2.0.16.amd64                     023661992287ccbc14b9629527c2b3af    
+noble           qbittorrent                 qbittorrent-nox-hdd             5.3.1                  qbittorrent-nox-hdd.5.3.1_lt1.2.20.amd64                 a82c758f5d0b6e76f87902cfa040689f    
 
 noble           qt6                         libqt6essentials-dev            6.11.1                 libqt6essentials-dev_6.11.1-2build1_amd64.deb            90965611848a1eb3c5b7f1ffbaeb0944    
 noble           qt6                         libqt6essentials-dev            6.11.2                 libqt6essentials-dev_6.11.2-2build1_amd64.deb            22905baedea404028611f8f0f5172650    
@@ -413,6 +416,7 @@ trixie          qbittorrent                 qbittorrent-nox                 5.1.
 trixie          qbittorrent                 qbittorrent-nox                 5.1.4                  qbittorrent-nox.5.1.4_lt2.0.12.amd64                     2b917774719c1ee4eee0d2b2bd83e488    
 trixie          qbittorrent                 qbittorrent-nox                 5.2.3                  qbittorrent-nox.5.2.3_lt2.0.14.amd64                     414227eb58e5336a9575d54d14adeeca    
 trixie          qbittorrent                 qbittorrent-nox                 5.3.1                  qbittorrent-nox.5.3.1_lt2.0.16.amd64                     36c1dd70f005623f67b3d958a66aaf29    
+trixie          qbittorrent                 qbittorrent-nox-hdd             5.3.1                  qbittorrent-nox-hdd.5.3.1_lt1.2.20.amd64                 a93d431af3b74b5755ee00ef309875dc    
 
 trixie          qt6                         libqt6essentials-dev            6.9.3                  libqt6essentials-dev_6.9.3-2build1_amd64.deb             50f6f3240a7d9195e223545f2f783107    
 trixie          qt6                         libqt6essentials-dev            6.11.1                 libqt6essentials-dev_6.11.1-2build1_amd64.deb            cdb2aad71dc8bedbe8e3116f6b6c3597    
