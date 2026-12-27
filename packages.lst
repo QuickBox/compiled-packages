@@ -64,6 +64,8 @@ bookworm        libtorrent-rasterbar        python3-libtorrent              2.0.
 bookworm        libtorrent-rasterbar        python3-libtorrent              2.0.14                 python3-libtorrent_2.0.14-1build1_amd64.deb              0f6024fa12a90aa54346e81d5c203d7d    
 bookworm        libtorrent-rasterbar        python3-libtorrent              2.0.16                 python3-libtorrent_2.0.16-1build1_amd64.deb              2990ff2b10d9d5aff18cb0626179cc38    
 
+bookworm        libvips                     quickbox-libvips                8.19.0                 quickbox-libvips_8.19.0-1build2_amd64.deb                53d4e009d0809b0a1931f2845c63a02c    
+
 bookworm        netdata                     netdata                         2.3.1                  netdata_2.3.1-1build1+webv1_amd64.deb                    1d65300d955aff65985f13d070a8b77f    
 bookworm        netdata                     netdata                         2.4.0                  netdata_2.4.0-1build1+webv1_amd64.deb                    24fa4e26cfd2eecab812370d4883d770    
 bookworm        netdata                     netdata                         2.5.0                  netdata_2.5.0-1build1+webv1_amd64.deb                    2b9e320d9939b7741b4f096eb613baee    
@@ -286,6 +288,8 @@ jammy           libtorrent-rasterbar        python3-libtorrent              2.0.
 jammy           libtorrent-rasterbar        python3-libtorrent              2.0.14                 python3-libtorrent_2.0.14-1build1_amd64.deb              1b13676878667a3777d244eb1ec1eab6    
 jammy           libtorrent-rasterbar        python3-libtorrent              2.0.16                 python3-libtorrent_2.0.16-1build1_amd64.deb              faa91602eaa04f396c7338884f737135    
 
+jammy           libvips                     quickbox-libvips                8.19.0                 quickbox-libvips_8.19.0-1build2_amd64.deb                544f6ead69f9af715cd76cbeb7d2d53a    
+
 jammy           netdata                     netdata                         2.3.1                  netdata_2.3.1-1build1+webv1_amd64.deb                    357afcfdc95b757bb2ad58bf062aa06d    
 jammy           netdata                     netdata                         2.4.0                  netdata_2.4.0-1build1+webv1_amd64.deb                    53a4f90677daccc2ca91a462339815ff    
 jammy           netdata                     netdata                         2.5.1                  netdata_2.5.1-1build1+webv1_amd64.deb                    c88a7f8359b4570c61fc47d26ecc4505    
@@ -360,6 +364,8 @@ noble           libtorrent-rasterbar        python3-libtorrent              2.0.
 noble           libtorrent-rasterbar        python3-libtorrent              2.0.14                 python3-libtorrent_2.0.14-1build1_amd64.deb              72c60e3cab21060d9a88a4448dcc90a4    
 noble           libtorrent-rasterbar        python3-libtorrent              2.0.16                 python3-libtorrent_2.0.16-1build1_amd64.deb              2dfe92f100f1a7a1b11d6f1cd26b6ddb    
 
+noble           libvips                     quickbox-libvips                8.19.0                 quickbox-libvips_8.19.0-1build2_amd64.deb                fba4aeaf9dc85a73eaaf3ede371a68d5    
+
 noble           python                      python311                       3.11.5                 python311_3.11.5-1build1_amd64.deb                       019919c7a34cbbe86b5a13cb4ab1dbe6    
 noble           python                      python313                       3.13.5                 python313_3.13.5-1build1_amd64.deb                       05d8343073f91fa38323b2db1c63297c    
 
@@ -406,6 +412,8 @@ trixie          libtorrent-rasterbar        python3-libtorrent              2.0.
 trixie          libtorrent-rasterbar        python3-libtorrent              2.0.13                 python3-libtorrent_2.0.13-1build1_amd64.deb              a545d82dc33472db18310d69cd6ec4d1    
 trixie          libtorrent-rasterbar        python3-libtorrent              2.0.14                 python3-libtorrent_2.0.14-1build1_amd64.deb              49dda0ea58f1730a09c509ddabe1cfcd    
 trixie          libtorrent-rasterbar        python3-libtorrent              2.0.16                 python3-libtorrent_2.0.16-1build1_amd64.deb              01291e900c8a7fa853564b8c20f7a33a    
+
+trixie          libvips                     quickbox-libvips                8.19.0                 quickbox-libvips_8.19.0-1build2_amd64.deb                468ce99d54139a9dd8d64ce4958bea72    
 
 trixie          netdata                     netdata                         2.7.1                  netdata_2.7.1-1build1+webv1_amd64.deb                    7cf29f2a220dca25f36d06c47dbaddbc    
 trixie          netdata                     netdata                         2.7.3                  netdata_2.7.3-1build1+webv1_amd64.deb                    f785e62283f75e9e6c5541101f62029e    
