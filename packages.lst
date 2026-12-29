@@ -29,6 +29,8 @@ bookworm        deluge                      deluge-web                      2.0.
 bookworm        deluge                      deluge-web                      2.0.5                  deluge-web_2.0.5-1build1_all.deb                         f812400875799e58dc6d57b14f8e50cd    
 bookworm        deluge                      deluge-web                      2.1.1                  deluge-web_2.1.1-1build1_all.deb                         c86c5ce7397aadfb6bdd6f27c6eee2b7    
 
+bookworm        glibc                       quickbox-glibc                  2.41                   quickbox-glibc_2.41-1build1_amd64.deb                    a7910d73a806578983437958c906680a    
+
 bookworm        libtorrent-rakshasa         libtorrent21                    0.13.8                 libtorrent21_0.13.8-1build1_amd64.deb                    81d3fff769387b56dc98c2861ca7c326    
 bookworm        libtorrent-rakshasa         libtorrent22                    0.14.0                 libtorrent22_0.14.0-1build1_amd64.deb                    236d001a03f52c2a1fe519e6f3e0640e    
 bookworm        libtorrent-rakshasa         libtorrent155                   0.15.5                 libtorrent155_0.15.5-1build1_amd64.deb                   7329db16ed9f4ced9582b84c43a0a723    
@@ -255,6 +257,8 @@ jammy           deluge                      deluge-web                      2.0.
 jammy           deluge                      deluge-web                      2.1.1                  deluge-web_2.1.1-1build1_all.deb                         28145a53a60c57d8a907ab96e7ce014e    
 
 jammy           gcc                         gcc-12.2.0                      12.2.0                 gcc_12.2.0-1build1_amd64.deb                             7c3d2a32fae02cb6290092ff72a0cd02    
+
+jammy           glibc                       quickbox-glibc                  2.41                   quickbox-glibc_2.41-1build1_amd64.deb                    8b076893063bb2dea1a084ee318c364c    
 
 jammy           libtorrent-rakshasa         libtorrent21                    0.13.8                 libtorrent21_0.13.8-1build1_amd64.deb                    bbbbc793e4448239686f95a7390597fd    
 jammy           libtorrent-rakshasa         libtorrent22                    0.14.0                 libtorrent22_0.14.0-1build1_amd64.deb                    22bb67e4ca257eb12b1fe231a35b83a8    
